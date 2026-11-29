@@ -75,6 +75,7 @@ header h1 {
 
 #services h3 {
     margin-top: 0;
+    color: var(--green);
 }
 
 figure {
