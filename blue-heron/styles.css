@@ -91,3 +91,31 @@ figure {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
+form {
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin-top: 1rem
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid solid #ccc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.btn-solid {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    cursor: pointer;
+    margin: 1.5rem 0 0;
+}
